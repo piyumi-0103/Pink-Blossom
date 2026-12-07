@@ -1,0 +1,128 @@
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <span class="flower flower-one">✿</span>
+
+        <p class="small-title">🌸 EVERYDAY FASHION 🌸</p>
+
+        <h2>Simple Styles,<br>Beautiful You.</h2>
+
+        <p class="description">
+            Feel comfortable, look beautiful.
+            Discover your favourite casual outfits
+            and everyday fashion with Pink Blossom.
+        </p>
+
+        <a href="#collection" class="main-button">
+            Explore Our Collection
+        </a>
+
+        <span class="flower flower-two">✿</span>
+    </div>
+
+    <div class="hero-image">
+        <img
+        src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900"
+        alt="Casual women's fashion">
+    </div>
+
+</section>
+
+<section class="categories" id="collection">
+
+    <p class="small-title">✿ FIND YOUR EVERYDAY STYLE ✿</p>
+
+    <h2>Casual Wear Collection</h2>
+
+    <div class="category-container">
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1551163943-3f6a855d1153?w=600" alt="Casual tops">
+            <h3>Casual Tops</h3>
+            <p>Simple and stylish everyday looks.</p>
+            <a href="#">Explore Collection →</a>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600" alt="Women's jeans">
+            <h3>Jeans & Trousers</h3>
+            <p>Comfortable styles for every day.</p>
+            <a href="#">Explore Collection →</a>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=600" alt="Women's casual dresses">
+            <h3>Casual Dresses</h3>
+            <p>Beautiful outfits for every occasion.</p>
+            <a href="#">Explore Collection →</a>
+        </div>
+
+    </div>
+</section>
+
+/* PINK BLOSSOM FLORAL THEME */
+
+.hero-content {
+    position: relative;
+}
+
+.flower {
+    position: absolute;
+    color: #e5a0b9;
+    font-size: 35px;
+    opacity: 0.75;
+}
+
+.flower-one {
+    top: -35px;
+    right: 30px;
+}
+
+.flower-two {
+    bottom: -35px;
+    left: 20px;
+}
+
+.categories {
+    position: relative;
+    background-color: #fffafd;
+}
+
+.categories::before {
+    content: "✿";
+    position: absolute;
+    top: 25px;
+    left: 4%;
+    color: #e9b1c5;
+    font-size: 30px;
+}
+
+.categories::after {
+    content: "✿";
+    position: absolute;
+    bottom: 25px;
+    right: 4%;
+    color: #e9b1c5;
+    font-size: 30px;
+}
+
+.category-card {
+    border: 1px solid #f8e4eb;
+    background: #ffffff;
+}
+
+.category-card p {
+    font-size: 12px;
+    color: #927783;
+    margin: 8px 0;
+}
+
+.category-card:hover {
+    border-color: #e6a4bc;
+    box-shadow: 0 8px 25px rgba(210, 140, 165, 0.15);
+}
+
+.small-title {
+    color: #c77998;
+}
