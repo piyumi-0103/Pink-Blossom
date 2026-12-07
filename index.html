@@ -1,128 +1,311 @@
 
-<section class="hero" id="home">
+<!DOCTYPE html>
+<html lang="en">
 
-    <div class="hero-content">
-        <span class="flower flower-one">✿</span>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <p class="small-title">🌸 EVERYDAY FASHION 🌸</p>
+    <title>Pink Blossom | Women's Fashion Boutique</title>
 
-        <h2>Simple Styles,<br>Beautiful You.</h2>
+    <meta name="description" content="Discover beautiful women's casual wear at Pink Blossom. Bloom in your own style!">
 
-        <p class="description">
-            Feel comfortable, look beautiful.
-            Discover your favourite casual outfits
-            and everyday fashion with Pink Blossom.
-        </p>
+    <!-- Website Icon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
-        <a href="#collection" class="main-button">
-            Explore Our Collection
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+
+        <div class="logo">🌸 Pink Blossom</div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Collections</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <a href="#cart" class="nav-button">
+            🛍️ Bag (<span id="cart-count">0</span>)
         </a>
 
-        <span class="flower flower-two">✿</span>
-    </div>
+    </header>
 
-    <div class="hero-image">
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="small-title">WELCOME TO PINK BLOSSOM</p>
+
+            <h1>
+                Bloom in Your
+                <span>Own Style.</span>
+            </h1>
+
+            <p class="description">
+                Discover your beauty with our lovely collection
+                of women's casual wear. Feel comfortable,
+                confident and beautiful every day.
+            </p>
+
+            <a href="#products" class="main-button">
+                Explore Collection ♡
+            </a>
+
+        </div>
+
         <img
-        src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900"
-        alt="Casual women's fashion">
-    </div>
+            class="hero-image"
+            src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=900"
+            alt="Elegant women's fashion"
+        >
 
-</section>
+    </section>
 
-<section class="categories" id="collection">
 
-    <p class="small-title">✿ FIND YOUR EVERYDAY STYLE ✿</p>
+    <!-- CATEGORIES -->
+    <section class="categories" id="categories">
 
-    <h2>Casual Wear Collection</h2>
-
-    <div class="category-container">
-
-        <div class="category-card">
-            <img src="https://images.unsplash.com/photo-1551163943-3f6a855d1153?w=600" alt="Casual tops">
-            <h3>Casual Tops</h3>
-            <p>Simple and stylish everyday looks.</p>
-            <a href="#">Explore Collection →</a>
+        <div class="section-title">
+            <h2>Shop by Collection</h2>
+            <p>Find something lovely for every occasion.</p>
         </div>
 
-        <div class="category-card">
-            <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600" alt="Women's jeans">
-            <h3>Jeans & Trousers</h3>
-            <p>Comfortable styles for every day.</p>
-            <a href="#">Explore Collection →</a>
+        <div class="category-container">
+
+            <div class="category-card">
+                <h3>♡ Casual Tops</h3>
+                <p>Simple styles for everyday beauty.</p>
+            </div>
+
+            <div class="category-card">
+                <h3>♡ Lovely Dresses</h3>
+                <p>Feel special in every little moment.</p>
+            </div>
+
+            <div class="category-card">
+                <h3>♡ Skirts & More</h3>
+                <p>Discover your favourite fashion pieces.</p>
+            </div>
+
         </div>
 
-        <div class="category-card">
-            <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=600" alt="Women's casual dresses">
-            <h3>Casual Dresses</h3>
-            <p>Beautiful outfits for every occasion.</p>
-            <a href="#">Explore Collection →</a>
+    </section>
+
+
+    <!-- PRODUCTS -->
+    <section class="products" id="products">
+
+        <div class="section-title">
+            <h2>Our Lovely Collection</h2>
+            <p>A little touch of beauty in every outfit 🌷</p>
         </div>
 
-    </div>
-</section>
+        <div class="product-container">
 
-/* PINK BLOSSOM FLORAL THEME */
+            <!-- PRODUCT 1 -->
+            <div class="product-card">
 
-.hero-content {
-    position: relative;
-}
+                <img
+                    src="https://images.unsplash.com/photo-1551163943-3f6a855d1153?w=700"
+                    alt="Women's casual outfit"
+                >
 
-.flower {
-    position: absolute;
-    color: #e5a0b9;
-    font-size: 35px;
-    opacity: 0.75;
-}
+                <h3>Everyday Elegance</h3>
 
-.flower-one {
-    top: -35px;
-    right: 30px;
-}
+                <p>LKR 3,500</p>
 
-.flower-two {
-    bottom: -35px;
-    left: 20px;
-}
+                <button class="add-btn">Add to Bag ♡</button>
 
-.categories {
-    position: relative;
-    background-color: #fffafd;
-}
+            </div>
 
-.categories::before {
-    content: "✿";
-    position: absolute;
-    top: 25px;
-    left: 4%;
-    color: #e9b1c5;
-    font-size: 30px;
-}
 
-.categories::after {
-    content: "✿";
-    position: absolute;
-    bottom: 25px;
-    right: 4%;
-    color: #e9b1c5;
-    font-size: 30px;
-}
+            <!-- PRODUCT 2 -->
+            <div class="product-card">
 
-.category-card {
-    border: 1px solid #f8e4eb;
-    background: #ffffff;
-}
+                <img
+                    src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=700"
+                    alt="Beautiful women's dress"
+                >
 
-.category-card p {
-    font-size: 12px;
-    color: #927783;
-    margin: 8px 0;
-}
+                <h3>Blossom Dress</h3>
 
-.category-card:hover {
-    border-color: #e6a4bc;
-    box-shadow: 0 8px 25px rgba(210, 140, 165, 0.15);
-}
+                <p>LKR 4,500</p>
 
-.small-title {
-    color: #c77998;
-}
+                <button class="add-btn">Add to Bag ♡</button>
+
+            </div>
+
+
+            <!-- PRODUCT 3 -->
+            <div class="product-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1566206091558-7f218b696731?w=700"
+                    alt="Women's fashion top"
+                >
+
+                <h3>Sweet Pink Style</h3>
+
+                <p>LKR 2,800</p>
+
+                <button class="add-btn">Add to Bag ♡</button>
+
+            </div>
+
+
+            <!-- PRODUCT 4 -->
+            <div class="product-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1583496661160-fb5886a13d44?w=700"
+                    alt="Women's casual clothing"
+                >
+
+                <h3>Soft Girl Look</h3>
+
+                <p>LKR 3,200</p>
+
+                <button class="add-btn">Add to Bag ♡</button>
+
+            </div>
+
+
+            <!-- PRODUCT 5 -->
+            <div class="product-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1591369822096-ffd140ec948f?w=700"
+                    alt="Women's stylish outfit"
+                >
+
+                <h3>Daily Bloom Top</h3>
+
+                <p>LKR 2,500</p>
+
+                <button class="add-btn">Add to Bag ♡</button>
+
+            </div>
+
+
+            <!-- PRODUCT 6 -->
+            <div class="product-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700"
+                    alt="Women's fashion collection"
+                >
+
+                <h3>Weekend Charm</h3>
+
+                <p>LKR 3,900</p>
+
+                <button class="add-btn">Add to Bag ♡</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SPECIAL OFFER -->
+    <section class="offer">
+
+        <h2>A Little Treat for You! 🌸</h2>
+
+        <p>Discover your favourite styles and enjoy 15% OFF your first order.</p>
+
+        <br>
+
+        <a href="#products" class="main-button">
+            Shop Now ♡
+        </a>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+
+        <h2>Our Little Story 🌷</h2>
+
+        <p>
+            Welcome to Pink Blossom, a little fashion corner created
+            for women who love simple, beautiful and comfortable styles.
+            We believe that fashion is not just about clothes.
+            It is about expressing yourself and feeling confident
+            in your own way.
+        </p>
+
+        <p>
+            Thank you for being part of our beautiful journey!
+        </p>
+
+    </section>
+
+
+    <!-- SHOPPING CART -->
+    <section class="cart" id="cart">
+
+        <div class="section-title">
+            <h2>Your Shopping Bag 🛍️</h2>
+            <p>Your favourite styles, all in one place.</p>
+        </div>
+
+        <div id="cart-items">
+            <p>Your shopping bag is empty. ♡</p>
+        </div>
+
+        <h3>Total: LKR <span id="cart-total">0.00</span></h3>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <h2>Let's Stay Connected ♡</h2>
+
+        <p>We would love to hear from you!</p>
+
+        <p>Email: pinkblossom@example.com</p>
+
+        <p>Instagram: @pinkblossom</p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 <span>Pink Blossom</span>.
+            Made with ♡ and flowers.
+        </p>
+
+        <p>Bloom in Your Own Style 🌸</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
